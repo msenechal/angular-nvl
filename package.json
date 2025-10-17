@@ -29,6 +29,7 @@
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
     "@neo4j-nvl/base": "^1.0.0",
+    "@neo4j-nvl/interaction-handlers": "^1.0.0",
     "@neo4j-nvl/react": "^1.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
