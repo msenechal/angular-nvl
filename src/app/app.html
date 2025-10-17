@@ -1,0 +1,49 @@
+<div class="app-container">
+  <nav class="navigation">
+    <h1>{{ title() }}</h1>
+    <a routerLink="/test" class="nav-link">Test NVL Graph</a>
+  </nav>
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>
+
+<style>
+  .app-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .navigation {
+    background: #f8f9fa;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .navigation h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    color: #0066cc;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+
+  .nav-link:hover {
+    background-color: #e9ecef;
+  }
+
+  main {
+    flex: 1;
+    overflow: auto;
+  }
+</style>
